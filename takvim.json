@@ -61,14 +61,15 @@
       "saat": "18:30",
       "tur": "hikaye",
       "dosya": "hikaye/s07_hangi_yaka.jpg",
-      "alt": "MRC UstaNet anket: İstanbul'da hangi yakadasın? Seçenekler: Avrupa Yakası, Anadolu Yakası. Cevabını mesajla yaz. 0545 868 94 61"
+      "alt": "MRC UstaNet anket: İstanbul'da hangi yakadasın? Seçenekler: Avrupa Yakası, Anadolu Yakası. Cevabını mesajla yaz. 0545 868 94 61",
+      "not": "Buffer'da planlandı"
     },
     {
       "tarih": "2026-12-07",
       "saat": "20:00",
       "tur": "reel",
       "dosya": "videolar/27_usta_tombalasi.mp4",
-      "not": "Buffer'da planlandı",
+      "not": "Buffer'da planlandı (kapak ve semt etiketleri 6 Ara'da güncellendi)",
       "kapak_ms": 0,
       "semtler": [
         "bayrampaşa",
@@ -88,14 +89,15 @@
       "saat": "18:30",
       "tur": "hikaye",
       "dosya": "hikaye/s08_sigorta.jpg",
-      "alt": "MRC UstaNet anket: Evinde sigorta en son ne zaman attı? Seçenekler: Bu hafta, Bu ay, Hiç atmadı, şanslıyım. Cevabını mesajla yaz. 0545 868 94 61"
+      "alt": "MRC UstaNet anket: Evinde sigorta en son ne zaman attı? Seçenekler: Bu hafta, Bu ay, Hiç atmadı, şanslıyım. Cevabını mesajla yaz. 0545 868 94 61",
+      "not": "Buffer'da planlandı"
     },
     {
       "tarih": "2026-12-08",
       "saat": "20:00",
       "tur": "reel",
       "dosya": "videolar/11_kabaran_fatura.mp4",
-      "not": "Buffer'da planlandı",
+      "not": "Buffer'da planlandı (kapak ve semt etiketleri 6 Ara'da güncellendi)",
       "kapak_ms": 0,
       "semtler": [
         "zeytinburnu",
@@ -128,7 +130,8 @@
         "arnavutköy",
         "büyükçekmece",
         "silivri"
-      ]
+      ],
+      "not": "Buffer'da planlandı (kapak ve semt etiketleri 6 Ara'da güncellendi)"
     },
     {
       "tarih": "2026-12-10",
@@ -155,7 +158,8 @@
         "kadıköy",
         "üsküdar",
         "ataşehir"
-      ]
+      ],
+      "not": "Buffer'da planlandı (kapak ve semt etiketleri 6 Ara'da güncellendi)"
     },
     {
       "tarih": "2026-12-11",
