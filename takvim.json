@@ -1,419 +1,721 @@
 {
- "aciklama": "MRC UstaNet müşteri Instagram'ı (@mrcdanisma) yayın takvimi. Her gün 12:30 hikâye, 20:00 Reel. Saatler İstanbul saati (+03:00).",
- "buffer": {
-  "organizationId": "6b1161b1f93ac9eb422e16fe",
-  "channelId": "6b1165898541f09ecb2f3d08"
- },
- "taban_url": "https://raw.githubusercontent.com/mrcdanisma/mrc-medya/medya/",
- "saat_dilimi": "+03:00",
- "gonderiler": [
-  {
-   "tarih": "2026-12-04",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h1_tanisma.jpg",
-   "not": "Buffer'da planlandı"
+  "aciklama": "MRC UstaNet müşteri Instagram'ı (@mrcdanisma) yayın takvimi. Her gün 12:30 hikâye, 18:30 soru/anket hikâyesi, 20:00 Reel. Saatler İstanbul saati (+03:00). Reel kapakları videonun ilk karesindedir (kapak_ms 0).",
+  "buffer": {
+    "organizationId": "6b1161b1f93ac9eb422e16fe",
+    "channelId": "6b1165898541f09ecb2f3d08"
   },
-  {
-   "tarih": "2026-12-04",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/28_anne_temizligi.mp4",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-05",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h3_bolgeler.jpg",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-05",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/26_iki_yaka.mp4",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-06",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h2_nasil_calisir.jpg",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-06",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/3_kayinvalide_avize.mp4",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-07",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h5_neden_mrc.jpg",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-07",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/27_usta_tombalasi.mp4",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-08",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h4_ipucu_sigorta.jpg",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-08",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/11_kabaran_fatura.mp4",
-   "not": "Buffer'da planlandı"
-  },
-  {
-   "tarih": "2026-12-09",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t01_ben_hallederim.jpg",
-   "alt": "Ustadan ipucu, ben hallederim demeden önce: Sigortayı kapatmadan hiçbir kabloya dokunma. Kontrol kalemi tek başına güvence değildir. Emin değilsen ustaya bırak. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-09",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/25_ben_hallederim.mp4",
-   "kapak_ms": 4000,
-   "metin": "Her ailede bir \"ben hallederim\" vardır 🔧😅\nTecrübesi: 1 internet videosu. Sigortayı kapatmak mı? \"Gerek yok!\" Sonuç malum… usta çağrıldı.\n\nAilendeki \"ben hallederim\"i etiketle 👇\n⚠️ Sigortayı kapatmadan elektriğe dokunma, emin değilsen ustaya bırak.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#elektrikçi #istanbulelektrikçi #benhallederim #evhali #komedi"
-  },
-  {
-   "tarih": "2026-12-10",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t11_elektrik_kesilince.jpg",
-   "alt": "Ustadan ipucu, elektrik kesilince: Önce komşulara sor, genel kesinti olabilir. Sadece sende ise sigorta kutusuna bak. Sigorta kalkmıyor ya da yine atıyorsa ustayı çağır. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-10",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/1_usta_3_saat_gelmedi.mp4",
-   "kapak_ms": 2500,
-   "metin": "\"Yarım saate oradayım\" dedi… 3 saat oldu ⏳😩\nAyşe sabahtan beri elektriksiz. Sonra MRC UstaNet'i aradı: asistanımız telefonu açtı, bölgedeki usta yola çıktı.\n\"Ohh be… içim rahatladı\" 😌\n\nSen en çok kaç saat usta bekledin? Yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#elektrikçi #istanbulelektrikçi #acilelektrikçi #elektrikarızası #usta"
-  },
-  {
-   "tarih": "2026-12-11",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t08_cocuklu_ev.jpg",
-   "alt": "Ustadan ipucu, çocuklu evde elektrik: Çocuk korumalı priz kullan. Açıktaki kabloları kanala al. Evde kaçak akım rölesi olduğundan emin ol. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-11",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/12_bebek_odasi.mp4",
-   "kapak_ms": 1000,
-   "metin": "Bebek odası hazır… peki ya prizler? 👶🔌\nAlçak prizler, ortada kablolar… Emeklemeye başlayınca her yere elini uzatır.\nUsta güvenlik kontrolü yaptı: çocuk korumalı prizler takıldı, açıktaki kablolar kanala alındı, kaçak akım rölesi test edildi ✅\n\nBebek bekleyen bir arkadaşına gönder 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#bebekodası #çocukgüvenliği #elektrikçi #istanbulelektrikçi #anneadayı"
-  },
-  {
-   "tarih": "2026-12-12",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_17_derbi.mp4"
-  },
-  {
-   "tarih": "2026-12-12",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/17_derbi_mac.mp4",
-   "kapak_ms": 1000,
-   "metin": "Büyük derbi: MRC 🆚 KARANLIK ⚽⚡\nKısa devre ileri çıktı, sigorta attı, ev karanlıkta kaldı! Top asistan Elif'te… uzun pas, Mehmet Usta topla buluşuyor…\n\nGerisi videoda 😄 Sence maçın adamı kim? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#derbi #futbol #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_20_masal.mp4"
-  },
-  {
-   "tarih": "2026-12-13",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/20_elektrik_masali.mp4",
-   "kapak_ms": 2500,
-   "metin": "Evvel zaman içinde, bir sarayda bütün avizeler sönmüş 🏰💡\nBirinci usta \"yarım saate dönerim\" demiş, bir daha dönmemiş. İkinci usta bir kablo çekmiş, bütün sigortalar atmış…\nTa ki kapıda güler yüzlü bir usta belirene kadar.\n\nMasalın sonunu yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#masal #avize #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-14",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/s01_hizmetler.jpg",
-   "alt": "Neler yapıyoruz: acil arıza, arıza tespiti, priz ve anahtar, sigorta ve kaçak akım, avize ve aydınlatma, ev ve işyeri. İstanbul'da 4 bölgede, usta 45 dakikada kapında. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-14",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/8_kafe_acilis.mp4",
-   "kapak_ms": 1000,
-   "metin": "Açılışa yarım saat var, kapıda kuyruk… ve sigorta attı ☕😱\nKahvesiz kafe olur mu? Barış hemen MRC UstaNet'i aradı: kayıt açıldı, bölgedeki usta yola çıktı.\nİşyerin için de tek arama yeter.\n\nKahvesini bekleyen birini etiketle ☕👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#kafe #işyeri #esnaf #elektrikçi #istanbulelektrikçi"
-  },
-  {
-   "tarih": "2026-12-15",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t05_isitici.jpg",
-   "alt": "Kış uyarısı, elektrikli ısıtıcı: Perde, koltuk ve yataktan uzak tut. Uzatma kablosu ya da ekleme prizle kullanma. Uyurken ve evden çıkarken kapat. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-15",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/5_hayriye_teyze.mp4",
-   "kapak_ms": 1000,
-   "metin": "Tanımadığın birini eve almak zor, değil mi? 👵🏻\nHayriye Teyze'nin mutfak ışığı yanmıyor ama eve yabancı almaya çekiniyor. MRC UstaNet'te ustalar sisteme kayıtlı, kim geleceği belli.\nUsta önce bakıyor, ne yapacağını anlatıyor… ve ışık yanıyor 💡\n\nEvde yalnız yaşayan büyüğüne göster 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#güvenilirusta #elektrikçi #istanbulelektrikçi #aile #teyze"
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_18_priz_korku.mp4"
-  },
-  {
-   "tarih": "2026-12-16",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/18_priz_korku.mp4",
-   "kapak_ms": 7000,
-   "metin": "Gerçek olaylardan esinlenilmiştir 👻🔌\nPriz bakıyor, ışıklar kendi kendine yanıp sönüyor, duvardan ses geliyor… Çağrılan ustalar ise asla gelmiyor.\nKötü ruh değil, kötü tesisat: kaçak akım ve topraklama sorunu.\n\nKorkmayın, kontrol ettirin. Cesaretin varsa sonuna kadar izle 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#korku #kaçakakım #topraklama #elektrikçi #istanbulelektrikçi"
-  },
-  {
-   "tarih": "2026-12-17",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t02_ekleme_priz.jpg",
-   "alt": "Ustadan ipucu, ekleme prizde dikkat: Isıtıcı, fırın, klima gibi güçlü cihazları ekleme prize takma. Ekleme prizleri birbirine takma. Isınan ya da kararan ekleme prizi değiştir. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-17",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/24_apartman_grubu.mp4",
-   "kapak_ms": 4000,
-   "metin": "Elektrik gidince apartman grubu 📱⚡\n\"Kargom gelirse alır mısınız?\", \"Aidatlar hâlâ yatmadı\", \"Hayırlı Cumalar 🌹\"… Herkes bir şey yazıyor, kimse çözmüyor.\nSelin ise tek arama yapıyor 📞\n\nSenin apartman grubun da böyle mi? 😄 Gruba at 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#apartmangrubu #komşular #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-18",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h1_tanisma_b.jpg",
-   "alt": "MRC UstaNet: Elektrikte sorun mu var? Tek arama yeter. İstanbul'da bölgendeki usta 45 dakikada kapında. 0545 868 94 61, mrcustanet.com"
-  },
-  {
-   "tarih": "2026-12-18",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/2_ogrenci_evi_parti.mp4",
-   "kapak_ms": 1000,
-   "metin": "Cuma gecesi, öğrenci evi, parti tam kıvamında… ve sigorta attı 🎉🔌\nEv sahibi tatilde, saat geç. \"Gecenin bu saatinde kim gelir ki?\" 🙄\nCevabı videoda: MRC UstaNet'e tek arama 📞\n\nEv arkadaşlarını etiketle, parti devam etsin 🎶👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#öğrencievi #parti #elektrikçi #istanbulelektrikçi #acilelektrikçi"
-  },
-  {
-   "tarih": "2026-12-19",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_19_kim_usta_ister.mp4"
-  },
-  {
-   "tarih": "2026-12-19",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/19_kim_usta_ister_yarisma.mp4",
-   "kapak_ms": 1000,
-   "metin": "Kim Usta İster? 🎤 Büyük ödüle tek soru kaldı!\n\"Evde elektrik gitti. Kimi ararsınız?\"\nHayriye Hanım telefon jokerini kullanıyor… ☎️\n\nSen olsan hangi şıkkı seçerdin? Yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#yarışma #elektrikçi #istanbulelektrikçi #hayriyeteyze #komedi"
-  },
-  {
-   "tarih": "2026-12-20",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t09_yilbasi_isiklari.jpg",
-   "alt": "Yılbaşı uyarısı: Dışarıda sadece dış mekâna uygun ışık ve priz kullan. Hepsini tek ekleme prize yükleme. Yatarken ve evden çıkarken ışıkları kapat. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-20",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/9_yilbasi_isiklari.mp4",
-   "kapak_ms": 4000,
-   "metin": "Yılbaşı ışıkları hazır 🎄✨ Ama hepsi tek ekleme prizde…\nPriz duman çıkarınca karar belli: bu iş şansa kalmaz. Usta balkona ayrı hat ve dış mekân prizi çekiyor ✅\n\nYılbaşı süslemesine başlayan birine gönder 🎄👇\n⚠️ Ekleme prizleri birbirine takma, ısınan prizi kullanma.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#yılbaşı #yılbaşıışıkları #evdekorasyonu #elektrikçi #istanbulelektrikçi"
-  },
-  {
-   "tarih": "2026-12-21",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h2_nasil_calisir_b.jpg",
-   "alt": "Nasıl çalışır? 1. Ara, asistanımız telefonu açar ve işini kaydeder. 2. İşin bölgendeki bir ustaya atanır, usta kapına gelir. 3. İş bitince ödemeyi MRC'ye yaparsın, memnuniyetini sorarız. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-21",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/7_takibi_mrcde.mp4",
-   "kapak_ms": 2500,
-   "metin": "Annen arıyor: \"Oğlum, mutfakta elektrik gitti.\" Sen toplantıdasın 📞💼\nKerem panik yapmıyor: MRC UstaNet'ten usta çağırıyor, gerisini telefonundan takip ediyor 👀\nİşin ustası var, takibi MRC'de.\n\nAilesi uzakta yaşayan birine gönder 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#takibimrcde #anne #elektrikçi #istanbulelektrikçi #usta"
-  },
-  {
-   "tarih": "2026-12-22",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t04_priz_yanik.jpg",
-   "alt": "Ustadan ipucu: Priz kararmış, ısınıyor ya da yanık kokuyorsa kullanmayı bırak, fişi çek ve ustaya kontrol ettir. Gevşek bağlantı yangın riski taşır. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-22",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/4_telefonu_acmayan_usta.mp4",
-   "kapak_ms": 1000,
-   "metin": "Geçen hafta yaptırdığın priz yine yandı… ve usta telefonu açmıyor 📵🔥\n\"Aradığınız numaraya şu anda ulaşılamıyor.\"\nİşte bu yüzden muhatabı olan bir yer lazım: MRC UstaNet'te usta tek başına değil, arkasında firma var.\n\nTelefonu açmayan ustayla karşılaştın mı? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#prizyandı #güvenilirusta #elektrikçi #istanbulelektrikçi #usta"
-  },
-  {
-   "tarih": "2026-12-23",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t10_uzatma_kablosu.jpg",
-   "alt": "Ustadan ipucu, uzatma kablosu: Kalıcı çözüm değildir, sürekli lazımsa yeni priz çektir. Halı altından ve kapı arasından geçirme. Makaralı kabloyu tamamen açarak kullan. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-23",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/10_yayinci_odasi_led.mp4",
-   "kapak_ms": 4000,
-   "metin": "\"Abi oda mağara gibi 😂\" Chat haklıydı 🎮💡\nArda kararını veriyor: MRC UstaNet'ten usta çağırıyor. Şerit LED'ler ve spotlar takılıyor, kablolar gizleniyor, tesisat güvenli.\nSonuç: \"Chat, tanıştırayım: MRC UstaNet işi!\" ✨\n\nOdası karanlık olan yayıncı arkadaşını etiketle 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#ledaydınlatma #yayıncı #oyuncuodası #elektrikçi #istanbulelektrikçi"
-  },
-  {
-   "tarih": "2026-12-24",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_21_uzay.mp4"
-  },
-  {
-   "tarih": "2026-12-24",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/21_gorev_kontrol_uzay.mp4",
-   "kapak_ms": 1000,
-   "metin": "Görev Kontrol, bir sorunumuz var: bütün ışıklar söndü 🚀🛰️\nİstasyon 34'te güç kaybı! Talep alındı, kayıt açıldı, bölgedeki ustalara haber gitti… Mehmet Usta görevi kabul etti.\n\"Ustayı takip edebiliyor muyuz?\" Elbette. Takibi MRC'de 😎\n\nSonunu izle, yorumlara bir 🚀 bırak 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#uzay #takibimrcde #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-25",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t03_kacak_akim_testi.jpg",
-   "alt": "Ustadan ipucu: Kaçak akım rölesinin test düğmesine ayda bir bas. Röle düşmeli, sonra kolunu kaldır. Düşmüyorsa ustayı çağır. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-25",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/16_kirik_kablolar_dizi.mp4",
-   "kapak_ms": 7000,
-   "metin": "Önceki bölümlerde… \"Yarım saate oradayım.\" 📺💔\nSelin üç gündür Ramazan Usta'yı bekliyor. \"Hep yarın, Ramazan! Hep yarın!\"\nEmre'nin önerisi: MRC UstaNet. Orada usta tek başına değil, arkasında bir firma var.\n\nKırık Kablolar: yeni bölüm yok, çünkü sorun çözüldü 😄 Diziyi kime izletirsin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#dizi #usta #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-26",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t07_banyo_mutfak.jpg",
-   "alt": "Ustadan ipucu, banyo ve mutfakta: Islak elle priz ve anahtara dokunma. Banyoda kapaklı priz kullan. Islak hacimdeki prizler kaçak akım rölesine bağlı olmalı. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-26",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/15_son_dakika_haber.mp4",
-   "kapak_ms": 4000,
-   "metin": "SON DAKİKA 📺 Şehirde aylardır süren usta krizi sona erdi!\nMuhabirimiz sahada, vatandaşlar konuşuyor… Peki bu başarının sırrı ne?\nHaberin devamı videoda 😄\n\nBu haberi kime gönderirsin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#sondakika #haber #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-27",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_14_belgesel.mp4"
-  },
-  {
-   "tarih": "2026-12-27",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/14_vahsi_sehir_belgesel.mp4",
-   "kapak_ms": 2500,
-   "metin": "Vahşi Şehir, Bölüm 1: Usta Türleri 🎥🦁\nBu topraklarda çok tuhaf bir tür yaşar: kaybolan usta. Önce söz verir, sonra iz bırakmadan ortadan kaybolur. Müşteri ise saatlerce bekler…\nAma doğa her zaman bir yol bulur. Karşınızda: MRC ustası.\n\nSen hangi usta türüyle karşılaştın? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#belgesel #usta #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-28",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h3_bolgeler_b.jpg",
-   "alt": "Hangi bölgelerdeyiz? Avrupa Batı, Avrupa Doğu, Anadolu Batı, Anadolu Doğu. Ustalarımız çalıştığı bölgeyi kendisi seçer, usta sana yakın. 0545 868 94 61, mrcustanet.com"
-  },
-  {
-   "tarih": "2026-12-28",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/22_ama_dahasi_var_reklam.mp4",
-   "kapak_ms": 1000,
-   "metin": "Elektrikleriniz mi gitti? Usta mı bulamıyorsunuz? 📺\nTek bir telefon: asistanımız karşılar, talebiniz kayda geçer, usta yola çıkar, iş bitince memnuniyetiniz sorulur.\nAMA DAHASI VAR! İstanbul'un dört bir yanında 🤩\n\nGece yarısı reklamlarını özleyenler buraya 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#amadahasıvar #reklam #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-29",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/t06_fatura.jpg",
-   "alt": "Ustadan ipucu, fatura kabardı mı: Bütün cihazları kapat ve fişlerini çek. Sayaç hâlâ sayıyorsa hatta kaçak olabilir. Ustaya ölçüm yaptır. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-29",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/23_salter_kasabasi_western.mp4",
-   "kapak_ms": 4000,
-   "metin": "Vahşi Batı'da bir kasaba vardı: Şalter Kasabası 🤠🌵\nKara Fatura parayı peşin alıp kaçıyordu. Ta ki ufukta turuncu yelekli bir usta görünene kadar…\n\"Bizde öyle yok. Önce iş biter, ödeme MRC'ye yapılır.\"\n\nWestern sevenler, bu sahneye bir 🤠 bırakın 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#western #kaçakakım #elektrikçi #istanbulelektrikçi #komedi"
-  },
-  {
-   "tarih": "2026-12-30",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/h5_neden_mrc_b.jpg",
-   "alt": "Neden MRC UstaNet? Usta 45 dakikada kapında. Arkanda firma var, tek ustaya mahkûm değilsin. Güler yüzlü, güvenilir hizmet. Her işten sonra memnuniyetini soruyoruz. 0545 868 94 61"
-  },
-  {
-   "tarih": "2026-12-30",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/6_apartman_grubu.mp4",
-   "kapak_ms": 7000,
-   "metin": "Apartman grubunda klasik soru: \"Güvenilir bir elektrikçi bilen var mı?\" 🏢📱\nBu bölümde Çınar Apartmanı sakinleri birbirine usta öneriyor, sonunda sigorta da tesisat da kontrol ediliyor ✅\n\nSen komşuna hangi ustayı önerirdin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#komşu #apartman #tavsiye #elektrikçi #istanbulelektrikçi"
-  },
-  {
-   "tarih": "2026-12-31",
-   "saat": "12:30",
-   "tur": "hikaye",
-   "dosya": "hikaye/tz_fragman.mp4"
-  },
-  {
-   "tarih": "2026-12-31",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/isigin_ustasi_fragman.mp4",
-   "kapak_ms": 1000,
-   "metin": "Bu şehir hiç uyumaz. Ama bir gece… ışıklar söndü 🎬\nMRC UstaNet sunar: IŞIĞIN USTASI\nBir usta. Bir çanta. Kırk beş dakika. Sinemalarda değil, kapınızda.\n\nYeni yılınız aydınlık olsun ✨ 2027'de de işin ustası var, takibi MRC'de.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#fragman #yılbaşı #elektrikçi #istanbulelektrikçi #mrcustanet"
-  }
- ]
+  "taban_url": "https://raw.githubusercontent.com/mrcdanisma/mrc-medya/medya/",
+  "saat_dilimi": "+03:00",
+  "gonderiler": [
+    {
+      "tarih": "2026-12-04",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h1_tanisma.jpg",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-04",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/28_anne_temizligi.mp4",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-05",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h3_bolgeler.jpg",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-05",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/26_iki_yaka.mp4",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-06",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h2_nasil_calisir.jpg",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-06",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/3_kayinvalide_avize.mp4",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-07",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h5_neden_mrc.jpg",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-07",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s07_hangi_yaka.jpg",
+      "alt": "MRC UstaNet anket: İstanbul'da hangi yakadasın? Seçenekler: Avrupa Yakası, Anadolu Yakası. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-07",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/27_usta_tombalasi.mp4",
+      "not": "Buffer'da planlandı",
+      "kapak_ms": 0,
+      "semtler": [
+        "bayrampaşa",
+        "gaziosmanpaşa",
+        "esenler"
+      ]
+    },
+    {
+      "tarih": "2026-12-08",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h4_ipucu_sigorta.jpg",
+      "not": "Buffer'da planlandı"
+    },
+    {
+      "tarih": "2026-12-08",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s08_sigorta.jpg",
+      "alt": "MRC UstaNet anket: Evinde sigorta en son ne zaman attı? Seçenekler: Bu hafta, Bu ay, Hiç atmadı, şanslıyım. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-08",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/11_kabaran_fatura.mp4",
+      "not": "Buffer'da planlandı",
+      "kapak_ms": 0,
+      "semtler": [
+        "zeytinburnu",
+        "güngören",
+        "beyoğlu"
+      ]
+    },
+    {
+      "tarih": "2026-12-09",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t01_ben_hallederim.jpg",
+      "alt": "Ustadan ipucu, ben hallederim demeden önce: Sigortayı kapatmadan hiçbir kabloya dokunma. Kontrol kalemi tek başına güvence değildir. Emin değilsen ustaya bırak. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-09",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s09_kivilcim.jpg",
+      "alt": "MRC UstaNet anket: Prizden kıvılcım çıktığını hiç gördün mü? Seçenekler: Evet, gördüm, Hayır, Hiç dikkat etmedim. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-09",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/25_ben_hallederim.mp4",
+      "kapak_ms": 0,
+      "metin": "Her ailede bir \"ben hallederim\" vardır 🔧😅\nTecrübesi: 1 internet videosu. Sigortayı kapatmak mı? \"Gerek yok!\" Sonuç malum… usta çağrıldı.\n\nAilendeki \"ben hallederim\"i etiketle 👇\n⚠️ Sigortayı kapatmadan elektriğe dokunma, emin değilsen ustaya bırak.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#elektrikçi #istanbulelektrikçi #benhallederim #evhali #komedi",
+      "semtler": [
+        "arnavutköy",
+        "büyükçekmece",
+        "silivri"
+      ]
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t11_elektrik_kesilince.jpg",
+      "alt": "Ustadan ipucu, elektrik kesilince: Önce komşulara sor, genel kesinti olabilir. Sadece sende ise sigorta kutusuna bak. Sigorta kalkmıyor ya da yine atıyorsa ustayı çağır. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s10_elektrik_gidince.jpg",
+      "alt": "MRC UstaNet anket: Elektrik gidince ilk ne yaparsın? Seçenekler: Komşuya sorarım, Sigorta kutusuna bakarım, Hemen ustayı ararım. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/1_usta_3_saat_gelmedi.mp4",
+      "kapak_ms": 0,
+      "metin": "\"Yarım saate oradayım\" dedi… 3 saat oldu ⏳😩\nAyşe sabahtan beri elektriksiz. Sonra MRC UstaNet'i aradı: asistanımız telefonu açtı, bölgedeki usta yola çıktı.\n\"Ohh be… içim rahatladı\" 😌\n\nSen en çok kaç saat usta bekledin? Yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#elektrikçi #istanbulelektrikçi #acilelektrikçi #elektrikarızası #usta",
+      "semtler": [
+        "kadıköy",
+        "üsküdar",
+        "ataşehir"
+      ]
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t08_cocuklu_ev.jpg",
+      "alt": "Ustadan ipucu, çocuklu evde elektrik: Çocuk korumalı priz kullan. Açıktaki kabloları kanala al. Evde kaçak akım rölesi olduğundan emin ol. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s11_ustaya_sor.jpg",
+      "alt": "MRC UstaNet ustaya sor: Evindeki elektrik sorununu yaz, ustamız cevaplasın. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/12_bebek_odasi.mp4",
+      "kapak_ms": 0,
+      "metin": "Bebek odası hazır… peki ya prizler? 👶🔌\nAlçak prizler, ortada kablolar… Emeklemeye başlayınca her yere elini uzatır.\nUsta güvenlik kontrolü yaptı: çocuk korumalı prizler takıldı, açıktaki kablolar kanala alındı, kaçak akım rölesi test edildi ✅\n\nBebek bekleyen bir arkadaşına gönder 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#bebekodası #çocukgüvenliği #elektrikçi #istanbulelektrikçi #anneadayı #beşiktaşelektrikçi #şişlielektrikçi #sarıyerelektrikçi #istanbul",
+      "semtler": [
+        "beşiktaş",
+        "şişli",
+        "sarıyer"
+      ]
+    },
+    {
+      "tarih": "2026-12-12",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_17_derbi.mp4"
+    },
+    {
+      "tarih": "2026-12-12",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s12_derbi.jpg",
+      "alt": "MRC UstaNet anket: Derbi akşamı elektrik giderse ne yaparsın? Seçenekler: Komşuya maça giderim, Telefondan izlerim, Hemen usta çağırırım. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-12",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/17_derbi_mac.mp4",
+      "kapak_ms": 0,
+      "metin": "Büyük derbi: MRC 🆚 KARANLIK ⚽⚡\nKısa devre ileri çıktı, sigorta attı, ev karanlıkta kaldı! Top asistan Elif'te… uzun pas, Mehmet Usta topla buluşuyor…\n\nGerisi videoda 😄 Sence maçın adamı kim? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#derbi #futbol #elektrikçi #istanbulelektrikçi #komedi #bakırköyelektrikçi #bahçelievlerelektrikçi #bağcılarelektrikçi #istanbul",
+      "semtler": [
+        "bakırköy",
+        "bahçelievler",
+        "bağcılar"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_20_masal.mp4"
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s13_lamba.jpg",
+      "alt": "MRC UstaNet anket: Evinde en çok hangi ışık bozuluyor? Seçenekler: Salon avizesi, Banyo lambası, Balkon ışığı. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/20_elektrik_masali.mp4",
+      "kapak_ms": 0,
+      "metin": "Evvel zaman içinde, bir sarayda bütün avizeler sönmüş 🏰💡\nBirinci usta \"yarım saate dönerim\" demiş, bir daha dönmemiş. İkinci usta bir kablo çekmiş, bütün sigortalar atmış…\nTa ki kapıda güler yüzlü bir usta belirene kadar.\n\nMasalın sonunu yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#masal #avize #elektrikçi #istanbulelektrikçi #komedi #ümraniyeelektrikçi #maltepeelektrikçi #kartalelektrikçi #istanbul",
+      "semtler": [
+        "ümraniye",
+        "maltepe",
+        "kartal"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s01_hizmetler.jpg",
+      "alt": "Neler yapıyoruz: acil arıza, arıza tespiti, priz ve anahtar, sigorta ve kaçak akım, avize ve aydınlatma, ev ve işyeri. İstanbul'da 4 bölgede, usta 45 dakikada kapında. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s14_isyeri.jpg",
+      "alt": "MRC UstaNet anket: İşyerinde elektrik arızası yüzünden iş durdu mu? Seçenekler: Evet, saatlerce, Kısa sürdü, Hiç olmadı. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/8_kafe_acilis.mp4",
+      "kapak_ms": 0,
+      "metin": "Açılışa yarım saat var, kapıda kuyruk… ve sigorta attı ☕😱\nKahvesiz kafe olur mu? Barış hemen MRC UstaNet'i aradı: kayıt açıldı, bölgedeki usta yola çıktı.\nİşyerin için de tek arama yeter.\n\nKahvesini bekleyen birini etiketle ☕👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#kafe #işyeri #esnaf #elektrikçi #istanbulelektrikçi #esenyurtelektrikçi #beylikdüzüelektrikçi #avcılarelektrikçi #istanbul",
+      "semtler": [
+        "esenyurt",
+        "beylikdüzü",
+        "avcılar"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t05_isitici.jpg",
+      "alt": "Kış uyarısı, elektrikli ısıtıcı: Perde, koltuk ve yataktan uzak tut. Uzatma kablosu ya da ekleme prizle kullanma. Uyurken ve evden çıkarken kapat. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s15_tanimak.jpg",
+      "alt": "MRC UstaNet anket: Eve gelen ustayı önceden bilmek senin için önemli mi? Seçenekler: Çok önemli, Biraz, Fark etmez. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/5_hayriye_teyze.mp4",
+      "kapak_ms": 0,
+      "metin": "Tanımadığın birini eve almak zor, değil mi? 👵🏻\nHayriye Teyze'nin mutfak ışığı yanmıyor ama eve yabancı almaya çekiniyor. MRC UstaNet'te ustalar sisteme kayıtlı, kim geleceği belli.\nUsta önce bakıyor, ne yapacağını anlatıyor… ve ışık yanıyor 💡\n\nEvde yalnız yaşayan büyüğüne göster 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#güvenilirusta #elektrikçi #istanbulelektrikçi #aile #teyze #pendikelektrikçi #tuzlaelektrikçi #sancaktepeelektrikçi #istanbul",
+      "semtler": [
+        "pendik",
+        "tuzla",
+        "sancaktepe"
+      ]
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_18_priz_korku.mp4"
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s16_topraklama.jpg",
+      "alt": "MRC UstaNet anket: Evinde topraklama var mı? Seçenekler: Var, Yok, Bilmiyorum. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/18_priz_korku.mp4",
+      "kapak_ms": 0,
+      "metin": "Gerçek olaylardan esinlenilmiştir 👻🔌\nPriz bakıyor, ışıklar kendi kendine yanıp sönüyor, duvardan ses geliyor… Çağrılan ustalar ise asla gelmiyor.\nKötü ruh değil, kötü tesisat: kaçak akım ve topraklama sorunu.\n\nKorkmayın, kontrol ettirin. Cesaretin varsa sonuna kadar izle 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#korku #kaçakakım #topraklama #elektrikçi #istanbulelektrikçi #fatihelektrikçi #eyüpsultanelektrikçi #kağıthaneelektrikçi #istanbul",
+      "semtler": [
+        "fatih",
+        "eyüpsultan",
+        "kağıthane"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t02_ekleme_priz.jpg",
+      "alt": "Ustadan ipucu, ekleme prizde dikkat: Isıtıcı, fırın, klima gibi güçlü cihazları ekleme prize takma. Ekleme prizleri birbirine takma. Isınan ya da kararan ekleme prizi değiştir. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s17_apartman.jpg",
+      "alt": "MRC UstaNet anket: Apartman grubunda en çok ne konuşulur? Seçenekler: Aidat, Elektrik ve su arızası, Hayırlı Cumalar. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/24_apartman_grubu.mp4",
+      "kapak_ms": 0,
+      "metin": "Elektrik gidince apartman grubu 📱⚡\n\"Kargom gelirse alır mısınız?\", \"Aidatlar hâlâ yatmadı\", \"Hayırlı Cumalar 🌹\"… Herkes bir şey yazıyor, kimse çözmüyor.\nSelin ise tek arama yapıyor 📞\n\nSenin apartman grubun da böyle mi? 😄 Gruba at 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#apartmangrubu #komşular #elektrikçi #istanbulelektrikçi #komedi #başakşehirelektrikçi #küçükçekmeceelektrikçi #sultangazielektrikçi #istanbul",
+      "semtler": [
+        "başakşehir",
+        "küçükçekmece",
+        "sultangazi"
+      ]
+    },
+    {
+      "tarih": "2026-12-18",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h1_tanisma_b.jpg",
+      "alt": "MRC UstaNet: Elektrikte sorun mu var? Tek arama yeter. İstanbul'da bölgendeki usta 45 dakikada kapında. 0545 868 94 61, mrcustanet.com"
+    },
+    {
+      "tarih": "2026-12-18",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s18_ekleme_priz.jpg",
+      "alt": "MRC UstaNet anket: Tek ekleme prize kaç cihaz takıyorsun? Seçenekler: 1-2 cihaz, 3-4 cihaz, 5 ve üstü. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-18",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/2_ogrenci_evi_parti.mp4",
+      "kapak_ms": 0,
+      "metin": "Cuma gecesi, öğrenci evi, parti tam kıvamında… ve sigorta attı 🎉🔌\nEv sahibi tatilde, saat geç. \"Gecenin bu saatinde kim gelir ki?\" 🙄\nCevabı videoda: MRC UstaNet'e tek arama 📞\n\nEv arkadaşlarını etiketle, parti devam etsin 🎶👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#öğrencievi #parti #elektrikçi #istanbulelektrikçi #acilelektrikçi #beykozelektrikçi #çekmeköyelektrikçi #sultanbeylielektrikçi #istanbul",
+      "semtler": [
+        "beykoz",
+        "çekmeköy",
+        "sultanbeyli"
+      ]
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_19_kim_usta_ister.mp4"
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s19_ustaya_sor.jpg",
+      "alt": "MRC UstaNet ustaya sor: Elektrikle ilgili merak ettiğin ne varsa sor. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-19",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/19_kim_usta_ister_yarisma.mp4",
+      "kapak_ms": 0,
+      "metin": "Kim Usta İster? 🎤 Büyük ödüle tek soru kaldı!\n\"Evde elektrik gitti. Kimi ararsınız?\"\nHayriye Hanım telefon jokerini kullanıyor… ☎️\n\nSen olsan hangi şıkkı seçerdin? Yorumlara yaz 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#yarışma #elektrikçi #istanbulelektrikçi #hayriyeteyze #komedi #bayrampaşaelektrikçi #gaziosmanpaşaelektrikçi #esenlerelektrikçi #istanbul",
+      "semtler": [
+        "bayrampaşa",
+        "gaziosmanpaşa",
+        "esenler"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t09_yilbasi_isiklari.jpg",
+      "alt": "Yılbaşı uyarısı: Dışarıda sadece dış mekâna uygun ışık ve priz kullan. Hepsini tek ekleme prize yükleme. Yatarken ve evden çıkarken ışıkları kapat. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s20_yilbasi.jpg",
+      "alt": "MRC UstaNet anket: Yılbaşı ışıklarını nereye takacaksın? Seçenekler: Balkona, Salona, Pencereye. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/9_yilbasi_isiklari.mp4",
+      "kapak_ms": 0,
+      "metin": "Yılbaşı ışıkları hazır 🎄✨ Ama hepsi tek ekleme prizde…\nPriz duman çıkarınca karar belli: bu iş şansa kalmaz. Usta balkona ayrı hat ve dış mekân prizi çekiyor ✅\n\nYılbaşı süslemesine başlayan birine gönder 🎄👇\n⚠️ Ekleme prizleri birbirine takma, ısınan prizi kullanma.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#yılbaşı #yılbaşıışıkları #evdekorasyonu #elektrikçi #istanbulelektrikçi #zeytinburnuelektrikçi #güngörenelektrikçi #beyoğluelektrikçi #istanbul",
+      "semtler": [
+        "zeytinburnu",
+        "güngören",
+        "beyoğlu"
+      ]
+    },
+    {
+      "tarih": "2026-12-21",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h2_nasil_calisir_b.jpg",
+      "alt": "Nasıl çalışır? 1. Ara, asistanımız telefonu açar ve işini kaydeder. 2. İşin bölgendeki bir ustaya atanır, usta kapına gelir. 3. İş bitince ödemeyi MRC'ye yaparsın, memnuniyetini sorarız. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-21",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s21_usta_bekleme.jpg",
+      "alt": "MRC UstaNet anket: Usta beklerken en çok ne sinir eder? Seçenekler: Geç gelmesi, Telefonu açmaması, Fiyatı sonradan söylemesi. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-21",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/7_takibi_mrcde.mp4",
+      "kapak_ms": 0,
+      "metin": "Annen arıyor: \"Oğlum, mutfakta elektrik gitti.\" Sen toplantıdasın 📞💼\nKerem panik yapmıyor: MRC UstaNet'ten usta çağırıyor, gerisini telefonundan takip ediyor 👀\nİşin ustası var, takibi MRC'de.\n\nAilesi uzakta yaşayan birine gönder 💛\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#takibimrcde #anne #elektrikçi #istanbulelektrikçi #usta #arnavutköyelektrikçi #büyükçekmeceelektrikçi #silivrielektrikçi #istanbul",
+      "semtler": [
+        "arnavutköy",
+        "büyükçekmece",
+        "silivri"
+      ]
+    },
+    {
+      "tarih": "2026-12-22",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t04_priz_yanik.jpg",
+      "alt": "Ustadan ipucu: Priz kararmış, ısınıyor ya da yanık kokuyorsa kullanmayı bırak, fişi çek ve ustaya kontrol ettir. Gevşek bağlantı yangın riski taşır. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-22",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s22_priz_yandi.jpg",
+      "alt": "MRC UstaNet anket: Evinde hiç priz yandı mı? Seçenekler: Evet, yandı, Yanık kokusu aldım, Hayır. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-22",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/4_telefonu_acmayan_usta.mp4",
+      "kapak_ms": 0,
+      "metin": "Geçen hafta yaptırdığın priz yine yandı… ve usta telefonu açmıyor 📵🔥\n\"Aradığınız numaraya şu anda ulaşılamıyor.\"\nİşte bu yüzden muhatabı olan bir yer lazım: MRC UstaNet'te usta tek başına değil, arkasında firma var.\n\nTelefonu açmayan ustayla karşılaştın mı? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#prizyandı #güvenilirusta #elektrikçi #istanbulelektrikçi #usta #kadıköyelektrikçi #üsküdarelektrikçi #ataşehirelektrikçi #istanbul",
+      "semtler": [
+        "kadıköy",
+        "üsküdar",
+        "ataşehir"
+      ]
+    },
+    {
+      "tarih": "2026-12-23",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t10_uzatma_kablosu.jpg",
+      "alt": "Ustadan ipucu, uzatma kablosu: Kalıcı çözüm değildir, sürekli lazımsa yeni priz çektir. Halı altından ve kapı arasından geçirme. Makaralı kabloyu tamamen açarak kullan. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-23",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s23_oda_isigi.jpg",
+      "alt": "MRC UstaNet anket: Odanda en çok hangi ışığı seviyorsun? Seçenekler: Tavan lambası, Şerit LED, Masa lambası. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-23",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/10_yayinci_odasi_led.mp4",
+      "kapak_ms": 0,
+      "metin": "\"Abi oda mağara gibi 😂\" Chat haklıydı 🎮💡\nArda kararını veriyor: MRC UstaNet'ten usta çağırıyor. Şerit LED'ler ve spotlar takılıyor, kablolar gizleniyor, tesisat güvenli.\nSonuç: \"Chat, tanıştırayım: MRC UstaNet işi!\" ✨\n\nOdası karanlık olan yayıncı arkadaşını etiketle 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#ledaydınlatma #yayıncı #oyuncuodası #elektrikçi #istanbulelektrikçi #beşiktaşelektrikçi #şişlielektrikçi #sarıyerelektrikçi #istanbul",
+      "semtler": [
+        "beşiktaş",
+        "şişli",
+        "sarıyer"
+      ]
+    },
+    {
+      "tarih": "2026-12-24",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_21_uzay.mp4"
+    },
+    {
+      "tarih": "2026-12-24",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s24_semt.jpg",
+      "alt": "MRC UstaNet anket: İstanbul'un hangi semtindesin? Seçenekler: Avrupa Yakası semtleri, Anadolu Yakası semtleri. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-24",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/21_gorev_kontrol_uzay.mp4",
+      "kapak_ms": 0,
+      "metin": "Görev Kontrol, bir sorunumuz var: bütün ışıklar söndü 🚀🛰️\nİstasyon 34'te güç kaybı! Talep alındı, kayıt açıldı, bölgedeki ustalara haber gitti… Mehmet Usta görevi kabul etti.\n\"Ustayı takip edebiliyor muyuz?\" Elbette. Takibi MRC'de 😎\n\nSonunu izle, yorumlara bir 🚀 bırak 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#uzay #takibimrcde #elektrikçi #istanbulelektrikçi #komedi #bakırköyelektrikçi #bahçelievlerelektrikçi #bağcılarelektrikçi #istanbul",
+      "semtler": [
+        "bakırköy",
+        "bahçelievler",
+        "bağcılar"
+      ]
+    },
+    {
+      "tarih": "2026-12-25",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t03_kacak_akim_testi.jpg",
+      "alt": "Ustadan ipucu: Kaçak akım rölesinin test düğmesine ayda bir bas. Röle düşmeli, sonra kolunu kaldır. Düşmüyorsa ustayı çağır. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-25",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s25_ustaya_sor.jpg",
+      "alt": "MRC UstaNet ustaya sor: Sigorta, priz, avize... Aklına takılanı sor. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-25",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/16_kirik_kablolar_dizi.mp4",
+      "kapak_ms": 0,
+      "metin": "Önceki bölümlerde… \"Yarım saate oradayım.\" 📺💔\nSelin üç gündür Ramazan Usta'yı bekliyor. \"Hep yarın, Ramazan! Hep yarın!\"\nEmre'nin önerisi: MRC UstaNet. Orada usta tek başına değil, arkasında bir firma var.\n\nKırık Kablolar: yeni bölüm yok, çünkü sorun çözüldü 😄 Diziyi kime izletirsin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#dizi #usta #elektrikçi #istanbulelektrikçi #komedi #ümraniyeelektrikçi #maltepeelektrikçi #kartalelektrikçi #istanbul",
+      "semtler": [
+        "ümraniye",
+        "maltepe",
+        "kartal"
+      ]
+    },
+    {
+      "tarih": "2026-12-26",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t07_banyo_mutfak.jpg",
+      "alt": "Ustadan ipucu, banyo ve mutfakta: Islak elle priz ve anahtara dokunma. Banyoda kapaklı priz kullan. Islak hacimdeki prizler kaçak akım rölesine bağlı olmalı. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-26",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s26_isitici.jpg",
+      "alt": "MRC UstaNet anket: Kışın elektrikli ısıtıcı kullanıyor musun? Seçenekler: Her gün, Bazen, Hiç. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-26",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/15_son_dakika_haber.mp4",
+      "kapak_ms": 0,
+      "metin": "SON DAKİKA 📺 Şehirde aylardır süren usta krizi sona erdi!\nMuhabirimiz sahada, vatandaşlar konuşuyor… Peki bu başarının sırrı ne?\nHaberin devamı videoda 😄\n\nBu haberi kime gönderirsin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#sondakika #haber #elektrikçi #istanbulelektrikçi #komedi #esenyurtelektrikçi #beylikdüzüelektrikçi #avcılarelektrikçi #istanbul",
+      "semtler": [
+        "esenyurt",
+        "beylikdüzü",
+        "avcılar"
+      ]
+    },
+    {
+      "tarih": "2026-12-27",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_14_belgesel.mp4"
+    },
+    {
+      "tarih": "2026-12-27",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s27_banyo.jpg",
+      "alt": "MRC UstaNet anket: Banyoda priz kullanırken içi rahat mı? Seçenekler: Rahat, Biraz endişeli, Hiç kullanmıyorum. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-27",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/14_vahsi_sehir_belgesel.mp4",
+      "kapak_ms": 0,
+      "metin": "Vahşi Şehir, Bölüm 1: Usta Türleri 🎥🦁\nBu topraklarda çok tuhaf bir tür yaşar: kaybolan usta. Önce söz verir, sonra iz bırakmadan ortadan kaybolur. Müşteri ise saatlerce bekler…\nAma doğa her zaman bir yol bulur. Karşınızda: MRC ustası.\n\nSen hangi usta türüyle karşılaştın? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#belgesel #usta #elektrikçi #istanbulelektrikçi #komedi #pendikelektrikçi #tuzlaelektrikçi #sancaktepeelektrikçi #istanbul",
+      "semtler": [
+        "pendik",
+        "tuzla",
+        "sancaktepe"
+      ]
+    },
+    {
+      "tarih": "2026-12-28",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h3_bolgeler_b.jpg",
+      "alt": "Hangi bölgelerdeyiz? Avrupa Batı, Avrupa Doğu, Anadolu Batı, Anadolu Doğu. Ustalarımız çalıştığı bölgeyi kendisi seçer, usta sana yakın. 0545 868 94 61, mrcustanet.com"
+    },
+    {
+      "tarih": "2026-12-28",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s28_ustaya_sor.jpg",
+      "alt": "MRC UstaNet ustaya sor: Evinde bir şey çalışmıyor mu? Bize yaz. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-28",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/22_ama_dahasi_var_reklam.mp4",
+      "kapak_ms": 0,
+      "metin": "Elektrikleriniz mi gitti? Usta mı bulamıyorsunuz? 📺\nTek bir telefon: asistanımız karşılar, talebiniz kayda geçer, usta yola çıkar, iş bitince memnuniyetiniz sorulur.\nAMA DAHASI VAR! İstanbul'un dört bir yanında 🤩\n\nGece yarısı reklamlarını özleyenler buraya 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#amadahasıvar #reklam #elektrikçi #istanbulelektrikçi #komedi #fatihelektrikçi #eyüpsultanelektrikçi #kağıthaneelektrikçi #istanbul",
+      "semtler": [
+        "fatih",
+        "eyüpsultan",
+        "kağıthane"
+      ]
+    },
+    {
+      "tarih": "2026-12-29",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/t06_fatura.jpg",
+      "alt": "Ustadan ipucu, fatura kabardı mı: Bütün cihazları kapat ve fişlerini çek. Sayaç hâlâ sayıyorsa hatta kaçak olabilir. Ustaya ölçüm yaptır. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-29",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s29_fatura.jpg",
+      "alt": "MRC UstaNet anket: Bu kış elektrik faturan nasıl? Seçenekler: Arttı, Aynı kaldı, Azaldı. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-29",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/23_salter_kasabasi_western.mp4",
+      "kapak_ms": 0,
+      "metin": "Vahşi Batı'da bir kasaba vardı: Şalter Kasabası 🤠🌵\nKara Fatura parayı peşin alıp kaçıyordu. Ta ki ufukta turuncu yelekli bir usta görünene kadar…\n\"Bizde öyle yok. Önce iş biter, ödeme MRC'ye yapılır.\"\n\nWestern sevenler, bu sahneye bir 🤠 bırakın 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#western #kaçakakım #elektrikçi #istanbulelektrikçi #komedi #başakşehirelektrikçi #küçükçekmeceelektrikçi #sultangazielektrikçi #istanbul",
+      "semtler": [
+        "başakşehir",
+        "küçükçekmece",
+        "sultangazi"
+      ]
+    },
+    {
+      "tarih": "2026-12-30",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/h5_neden_mrc_b.jpg",
+      "alt": "Neden MRC UstaNet? Usta 45 dakikada kapında. Arkanda firma var, tek ustaya mahkûm değilsin. Güler yüzlü, güvenilir hizmet. Her işten sonra memnuniyetini soruyoruz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-30",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s30_tavsiye.jpg",
+      "alt": "MRC UstaNet anket: Usta tavsiyesini nereden alırsın? Seçenekler: Apartman grubu, Komşu ve akraba, İnternet. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-30",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/6_apartman_grubu.mp4",
+      "kapak_ms": 0,
+      "metin": "Apartman grubunda klasik soru: \"Güvenilir bir elektrikçi bilen var mı?\" 🏢📱\nBu bölümde Çınar Apartmanı sakinleri birbirine usta öneriyor, sonunda sigorta da tesisat da kontrol ediliyor ✅\n\nSen komşuna hangi ustayı önerirdin? 👇\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#komşu #apartman #tavsiye #elektrikçi #istanbulelektrikçi #beykozelektrikçi #çekmeköyelektrikçi #sultanbeylielektrikçi #istanbul",
+      "semtler": [
+        "beykoz",
+        "çekmeköy",
+        "sultanbeyli"
+      ]
+    },
+    {
+      "tarih": "2026-12-31",
+      "saat": "12:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/tz_fragman.mp4"
+    },
+    {
+      "tarih": "2026-12-31",
+      "saat": "18:30",
+      "tur": "hikaye",
+      "dosya": "hikaye/s31_yeni_yil.jpg",
+      "alt": "MRC UstaNet anket: 2027'de evinde ilk ne yenilensin? Seçenekler: Prizler, Aydınlatma, Sigorta kutusu. Cevabını mesajla yaz. 0545 868 94 61"
+    },
+    {
+      "tarih": "2026-12-31",
+      "saat": "20:00",
+      "tur": "reel",
+      "dosya": "videolar/isigin_ustasi_fragman.mp4",
+      "kapak_ms": 0,
+      "metin": "Bu şehir hiç uyumaz. Ama bir gece… ışıklar söndü 🎬\nMRC UstaNet sunar: IŞIĞIN USTASI\nBir usta. Bir çanta. Kırk beş dakika. Sinemalarda değil, kapınızda.\n\nYeni yılınız aydınlık olsun ✨ 2027'de de işin ustası var, takibi MRC'de.\n\n📞 0545 868 94 61 · mrcustanet.com\n\n#fragman #yılbaşı #elektrikçi #istanbulelektrikçi #mrcustanet #bayrampaşaelektrikçi #gaziosmanpaşaelektrikçi #esenlerelektrikçi #istanbul",
+      "semtler": [
+        "bayrampaşa",
+        "gaziosmanpaşa",
+        "esenler"
+      ]
+    }
+  ]
 }
