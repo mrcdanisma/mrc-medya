@@ -146,6 +146,17 @@
    "alt": "MRC UstaNet anket: Prizden kıvılcım çıktığını hiç gördün mü? Seçenekler: Evet, gördüm, Hayır, Hiç dikkat etmedim. Cevabını mesajla yaz. 0545 868 94 61"
   },
   {
+   "tarih": "2026-12-09",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/30_turk_teyzeleri.mp4",
+   "kapak_ms": 0,
+   "metin": "Usta gelince Türk teyzeleri 😂👵\n1️⃣ Kapıda kolonya ikram eder 🍋\n2️⃣ Ustayı doyurmadan bırakmaz 🍲\n3️⃣ \"Evli misin oğlum?\" diye sorar 💍\n4️⃣ Parayı cebine sıkıştırır 💸\n5️⃣ Usta gidince arkasından su döker 💧\n\nSesi aç 🔊 Teyzene gönder, bakalım kendini tanıyacak mı 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#türkteyzeleri #mehmetusta #komedi #elektrikçi #istanbulelektrikçi #fatihelektrikçi #zeytinburnuelektrikçi #eyüpsultanelektrikçi #istanbul",
+   "onay": true,
+   "not": "Mustafa 9 Ara 08:37'de onayladı; Buffer'da 20:00'ye planlandı",
+   "buffer_id": "6b18c7af03621d5071608d9f"
+  },
+  {
    "tarih": "2026-12-10",
    "saat": "12:30",
    "tur": "hikaye",
@@ -405,19 +416,7 @@
    "alt": "MRC UstaNet anket: 2027'de evinde ilk ne yenilensin? Seçenekler: Prizler, Aydınlatma, Sigorta kutusu. Cevabını mesajla yaz. 0545 868 94 61"
   }
  ],
- "onay_bekleyen_reels": [
-  {
-   "tarih": "2026-12-09",
-   "saat": "20:00",
-   "tur": "reel",
-   "dosya": "videolar/30_turk_teyzeleri.mp4",
-   "kapak_ms": 0,
-   "metin": "Usta gelince Türk teyzeleri 😂👵\n1️⃣ Kapıda kolonya ikram eder 🍋\n2️⃣ Ustayı doyurmadan bırakmaz 🍲\n3️⃣ \"Evli misin oğlum?\" diye sorar 💍\n4️⃣ Parayı cebine sıkıştırır 💸\n5️⃣ Usta gidince arkasından su döker 💧\n\nSesi aç 🔊 Teyzene gönder, bakalım kendini tanıyacak mı 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#türkteyzeleri #mehmetusta #komedi #elektrikçi #istanbulelektrikçi #fatihelektrikçi #zeytinburnuelektrikçi #eyüpsultanelektrikçi #istanbul",
-   "onay": false,
-   "buffer_taslak": "6b18c7af03621d5071608d9f",
-   "not": "Mustafa'nın onayı bekleniyor; onaylanınca 'gonderiler'e döner"
-  }
- ],
+ "onay_bekleyen_reels": [],
  "paylasilan_reels": [
   {
    "dosya": "videolar/2_ogrenci_evi_parti.mp4",
