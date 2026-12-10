@@ -416,7 +416,23 @@
    "alt": "MRC UstaNet anket: 2027'de evinde ilk ne yenilensin? Seçenekler: Prizler, Aydınlatma, Sigorta kutusu. Cevabını mesajla yaz. 0545 868 94 61"
   }
  ],
- "onay_bekleyen_reels": [],
+ "onay_bekleyen_reels": [
+  {
+   "tarih": "2026-12-10",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/31_turk_dedeleri.mp4",
+   "kapak_ms": 0,
+   "metin": "Usta gelince Türk dedeleri 😂👴\n1️⃣ \"Bu tesisatı ben çektim!\" der 🔧\n2️⃣ Ustanın başında durup akıl verir 🧐\n3️⃣ Askerlik anısı anlatır 🎖️\n4️⃣ \"Bizim zamanda 5 lira!\" der 💰\n5️⃣ Ustayı tavlaya davet eder 🎲\n\nSesi aç 🔊 Dedene gönder, bakalım kendini tanıyacak mı 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#türkdedeleri #mehmetusta #komedi #elektrikçi #istanbulelektrikçi #üsküdarelektrikçi #ataşehirelektrikçi #sancaktepeelektrikçi #istanbul",
+   "semtler": [
+    "üsküdar",
+    "ataşehir",
+    "sancaktepe"
+   ],
+   "onay": false,
+   "not": "Mustafa'nın 18:00 onayı bekleniyor"
+  }
+ ],
  "paylasilan_reels": [
   {
    "dosya": "videolar/2_ogrenci_evi_parti.mp4",
