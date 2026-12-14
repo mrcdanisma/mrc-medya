@@ -462,7 +462,7 @@
    "kapak_ms": 0,
    "metin": "Mehmet Usta sahnede: Usta çıkışları 🎤😂\n📞 \"Usta, priz çalışmıyor!\" → Fiş takılı değilmiş 😅\n🔧 \"Hallettim, sadece biraz duman çıktı!\" → O duman yardım çağrısı 🔥\n🎧 \"Işıklar müziğe göre yansın!\" → Usta DJ değil 😂\n⏱️ \"45 dakikada gelemezsin, değil mi?\" → Kapıyı açıyor, usta orada ✅\n\nSesi aç 🔊 Bu müşteriyi tanıyorsan etiketle 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#standup #mehmetusta #komedi #elektrikçi #istanbulelektrikçi #maltepeelektrikçi #ümraniyeelektrikçi #bahçelievlerelektrikçi #istanbul",
    "onay": false,
-   "not": "Benzersiz format (stand-up); 13 Ara 18:00'de onaya sunulacak"
+   "not": "Benzersiz format (stand-up); 13 Ara 18:00'de onaya sunulacak; 13 Ara 18:00'de onaya sunuldu, cevap gelmedi; paylaşılmadı, onay bekliyor"
   },
   {
    "tarih": "2026-12-14",
@@ -493,6 +493,21 @@
    ],
    "onay": false,
    "not": "Benzersiz format (kız isteme gecesi, tek mekânda hikâye); 15 Ara 18:00'de onaya sunulacak"
+  },
+  {
+   "tarih": "2026-12-16",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/38_berber_sohbeti.mp4",
+   "kapak_ms": 0,
+   "metin": "Berberde elektrik sohbeti 💈😂\n✂️ Berber: \"Kaskı çıkar abi!\" → Usta: \"Olmaz, iş güvenliği!\"\n🔌 \"Prize sakız yapıştır\" → YANLIŞ! Önce sigortayı kapat, ustayı ara\n🩹 \"Sigortayı bantla\" → YANLIŞ! Sigorta seni korur, arıza aranır\n⏱️ Sen saça bak, elektriği bize bırak: usta 45 dakikada kapında ✅\n\nSesi aç 🔊 Berberinden duyduğun en garip tavsiye ne? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#berbersohbeti #elektrikgüvenliği #komedi #elektrikçi #istanbulelektrikçi #tuzlaelektrikçi #eyüpsultanelektrikçi #güngörenelektrikçi #istanbul",
+   "semtler": [
+    "tuzla",
+    "eyüpsultan",
+    "güngören"
+   ],
+   "onay": false,
+   "not": "Benzersiz format (berberde elektrik sohbeti, YANLIŞ damgası); 16 Ara 18:00'de onaya sunulacak"
   }
  ],
  "paylasilan_reels": [
