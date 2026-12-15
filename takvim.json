@@ -477,7 +477,7 @@
     "beylikdüzü"
    ],
    "onay": false,
-   "not": "Benzersiz format (mahalle muhtarının hoparlör anonsu); 14 Ara 18:00'de onaya sunulacak"
+   "not": "Benzersiz format (mahalle muhtarının hoparlör anonsu); 14 Ara 18:00'de onaya sunulacak; 14 Ara 18:00'de onaya sunuldu, cevap gelmedi; paylaşılmadı, onay bekliyor"
   },
   {
    "tarih": "2026-12-15",
@@ -508,6 +508,21 @@
    ],
    "onay": false,
    "not": "Benzersiz format (berberde elektrik sohbeti, YANLIŞ damgası); 16 Ara 18:00'de onaya sunulacak"
+  },
+  {
+   "tarih": "2026-12-17",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/39_tasinma_gunu.mp4",
+   "kapak_ms": 0,
+   "metin": "Yeni eve taşınma günü 📦😂\n📺 Televizyonun duvarında priz yok\n🧊 Buzdolabının kablosu yetişmiyor\n🔌 Uzatmalar arka arkaya eklendi, kablodan duman çıktı ⚠️\n✅ MRC UstaNet arandı, usta 45 dakikada kapıda, yeni priz çekildi\n\nSesi aç 🔊 Taşınırken siz en çok neyi aradınız? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#taşınma #yeniev #komedi #elektrikçi #istanbulelektrikçi #arnavutköyelektrikçi #beykozelektrikçi #sultanbeylielektrikçi #istanbul",
+   "semtler": [
+    "arnavutköy",
+    "beykoz",
+    "sultanbeyli"
+   ],
+   "onay": false,
+   "not": "Benzersiz format (yeni eve taşınma günü, çift + koliler); 17 Ara 18:00'de onaya sunulacak"
   }
  ],
  "paylasilan_reels": [
