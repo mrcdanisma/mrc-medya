@@ -545,7 +545,23 @@
    "buffer_id": "6b22ed8a3fa8ea8f4f46a3f8"
   }
  ],
- "onay_bekleyen_reels": [],
+ "onay_bekleyen_reels": [
+  {
+   "tarih": "2026-12-17",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/41_hesap_kavgasi.mp4",
+   "kapak_ms": 0,
+   "metin": "Usta işi bitirdi, asıl kavga şimdi başladı 💸😂\n🧾 Cemil Bey: \"Borcumuz ne? Ben vereyim!\"\n💢 Zeki Enişte: \"Çek elini, bu sefer ben ödüyorum!\"\n🤫 Saadet Hanım parayı gizlice ustanın çantasına sıkıştırdı\n👛 Babaanne emekli maaşıyla kapıda belirdi\n✅ Mehmet Usta: \"Kavga etmeyin, ödemeyi MRC alıyor!\"\n\nSesi aç 🔊 Sizin evde hesabı kim öder? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#hesapkavgası #türkailesi #komedi #elektrikçi #istanbulelektrikçi #bahçelievlerelektrikçi #kağıthaneelektrikçi #ümraniyeelektrikçi #istanbul",
+   "semtler": [
+    "bahçelievler",
+    "kağıthane",
+    "ümraniye"
+   ],
+   "onay": false,
+   "not": "Yeni içerik yönü (45 dk ana konu değil): Hesap kavgası, ana mesaj 'ödemeyi MRC alır'. Mustafa 16 Ara 23:29'da izlemek istedi; 17 Ara 00:00 civarı onaya gönderildi."
+  }
+ ],
  "paylasilan_reels": [
   {
    "dosya": "videolar/2_ogrenci_evi_parti.mp4",
