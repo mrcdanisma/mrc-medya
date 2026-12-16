@@ -492,7 +492,7 @@
     "çekmeköy"
    ],
    "onay": false,
-   "not": "Benzersiz format (kız isteme gecesi, tek mekânda hikâye); 15 Ara 18:00'de onaya sunulacak"
+   "not": "Benzersiz format (kız isteme gecesi, tek mekânda hikâye); 15 Ara 18:00'de onaya sunulacak; 15 Ara 18:00'de onaya sunuldu, cevap gelmedi; paylaşılmadı, onay bekliyor"
   },
   {
    "tarih": "2026-12-16",
@@ -523,6 +523,21 @@
    ],
    "onay": false,
    "not": "Benzersiz format (yeni eve taşınma günü, çift + koliler); 17 Ara 18:00'de onaya sunulacak"
+  },
+  {
+   "tarih": "2026-12-18",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/40_dugun_gecesi.mp4",
+   "kapak_ms": 0,
+   "metin": "Düğün gecesi elektrik gitti 💍😂\n💃 Tam ilk dansta ışıklar söndü\n⚠️ Necmi Amca sigortaya bakmaya kalktı, Sevim Teyze durdurdu\n📱 Telefon fenerleriyle halay devam etti\n📩 Bölgedeki ustaya haber gitti, usta 45 dakikada kapıda ✅\n\nSesi aç 🔊 Düğünde sizin başınıza neler geldi? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#düğün #halay #komedi #elektrikçi #istanbulelektrikçi #büyükçekmeceelektrikçi #silivrielektrikçi #şileelektrikçi #istanbul",
+   "semtler": [
+    "büyükçekmece",
+    "silivri",
+    "şile"
+   ],
+   "onay": false,
+   "not": "Benzersiz format (düğünde elektrik gitti, fenerlerle halay); 18 Ara 18:00'de onaya sunulacak"
   }
  ],
  "paylasilan_reels": [
