@@ -722,7 +722,7 @@
    "tarih": "2026-12-30",
    "saat": "20:00",
    "tur": "reel",
-   "dosya": "videolar/53_online_toplanti.mp4",
+   "dosya": "videolar/53_online_toplanti_v2.mp4",
    "kapak_ms": 0,
    "metin": "Bunu evden çalışan arkadaşına gönder, kendini görecek 😂💻\n💻 Toplantı başladı… 🔋 Pil %9, odadaki priz çalışmıyor!\n🔇 Can (mikrofon kapalı): \"Anne! Bilgisayar şarj olmuyor, pil bitiyor!\"\n📱 Saadet Hanım: \"Tamam oğlum, tek telefonla iş kaydı açtırdım!\"\n📷 Can: \"Kamerayı kapatsam, pil yeter mi?\"\n💬 Patron: \"Can, camera on please 🙂\"\n🔌 Usta geldi, prizi değiştirdi: ⚡ Şarj oluyor!\n👷 Mehmet Usta (kameraya el sallayarak): \"Kolay gelsin! Artık şarj oluyor!\"\n💬 Patron: \"Who is this? 😄\"\n👵 Hatice Nine: \"Patron da çay içer mi?\" ☕\n\nTek telefon yeter: asistanımız iş kaydını sizin yerinize açar 📞\nSesi aç 🔊 Toplantı ortasında sizin başınıza ne geldi? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#evdençalışmak #onlinetoplantı #komedi #elektrikçi #istanbulelektrikçi #gaziosmanpaşaelektrikçi #güngörenelektrikçi #büyükçekmeceelektrikçi #istanbul",
    "semtler": [
@@ -731,7 +731,7 @@
     "büyükçekmece"
    ],
    "onay": true,
-   "not": "Kısa format (27 sn): Online toplantı, görüntülü toplantı ekranı; ana mesaj 'tek telefon yeter, asistan iş kaydını açar'. Onaysız akış (Mustafa 19 Ara 16:29); Buffer 10/10 dolu olduğu için 21:23 doldurma görevi planlayacak."
+   "not": "Kısa format (27 sn): Online toplantı, görüntülü toplantı ekranı; ana mesaj 'tek telefon yeter, asistan iş kaydını açar'. Onaysız akış (Mustafa 19 Ara 16:29); Buffer 10/10 dolu olduğu için 21:23 doldurma görevi planlayacak. 29 Ara: v2 (balon yazısı sesle aynı: \"Bilgisayar şarj olmuyor\"); Buffer gönderisinin videosu v2 ile değiştirildi."
   },
   {
    "tarih": "2026-12-31",
@@ -754,6 +754,21 @@
    ],
    "onay": true,
    "not": "Kısa format (29 sn): Emlakçıyla ev gezmek; ana mesaj 'güler yüzlü hizmet'. Açıklamada yeni yıl iyi dileği var. Onaysız akış (Mustafa 19 Ara 16:29); Buffer 10/10 dolu olduğu için 21:23 doldurma görevi planlayacak."
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "20:00",
+   "tur": "reel",
+   "dosya": "videolar/55_dogum_gunu.mp4",
+   "kapak_ms": 0,
+   "metin": "Bunu sürprizi hep elinde patlayan akrabana gönder 😂🎂\n🤫 Saadet Hanım: \"Sessiz olun! Hoca geliyor!\"\n🎂 Işıklar kapalı, yalnızca pasta mumları yanıyor…\n👆 Zeki Enişte anahtara bastı: TIK… ışık yok! Yine de bağırdı: \"Sürpriz, Hocam!\"\n😱 Hikmet Hoca: \"Kim var orada?!\"\n📱 Saadet Hanım: \"Hocam, biziz! Anahtar bozuldu!\" (iş kaydı açıldı ✅)\n🕯️ Pastanın mumları eriyip bitti…\n💡 Usta geldi, anahtarı değiştirdi, ışık geldi!\n🎉 Zeki Enişte: \"Sürpriz! İyi ki doğdun Hocam!\"\n😄 Hikmet Hoca: \"Bu sefer gördüm!\"\n⭐ İş bitince memnuniyet anketi geldi. Ece: \"Ustaya beş yıldız! Pastaya on yıldız!\"\n\nİş bitince memnuniyetiniz sorulur ⭐\nSesi aç 🔊 Sizin sürprizinizde ne ters gitti? Yorumlara yaz 👇\nTakip et, Mehmet Usta yarın yine geliyor 🔔\n🎉 Mutlu yıllar!\n\n📞 Arayın, asistanımız sizin yerinize iş kaydı açsın!\n☎️ 0545 868 94 61 · mrcustanet.com\n\n#doğumgünü #sürpriz #komedi #elektrikçi #istanbulelektrikçi #kağıthaneelektrikçi #ümraniyeelektrikçi #başakşehirelektrikçi #istanbul",
+   "semtler": [
+    "kağıthane",
+    "ümraniye",
+    "başakşehir"
+   ],
+   "onay": true,
+   "not": "Kısa format (29 sn): Sürpriz doğum günü; ana mesaj 'iş bitince memnuniyetiniz sorulur'. Açıklamada 'Mutlu yıllar' iyi dileği var. Onaysız akış (Mustafa 19 Ara 16:29)."
   }
  ],
  "onay_bekleyen_reels": [],
