@@ -768,7 +768,8 @@
     "başakşehir"
    ],
    "onay": true,
-   "not": "Kısa format (29 sn): Sürpriz doğum günü; ana mesaj 'iş bitince memnuniyetiniz sorulur'. Açıklamada 'Mutlu yıllar' iyi dileği var. Onaysız akış (Mustafa 19 Ara 16:29)."
+   "not": "Kısa format (29 sn): Sürpriz doğum günü; ana mesaj 'iş bitince memnuniyetiniz sorulur'. Açıklamada 'Mutlu yıllar' iyi dileği var. Onaysız akış (Mustafa 19 Ara 16:29). Buffer 29 Ara 10:11 planlandı.",
+   "buffer_id": "6b335d27540cfa94438b0ae5"
   }
  ],
  "onay_bekleyen_reels": [],
