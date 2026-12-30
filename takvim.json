@@ -784,7 +784,8 @@
     "küçükçekmece"
    ],
    "onay": true,
-   "not": "Kısa format (27 sn): Pazarlıkçı Nine; ana mesaj 'ödemeyi MRC alır' (fiyat yok). Onaysız akış (Mustafa 19 Ara 16:29)."
+   "not": "Kısa format (27 sn): Pazarlıkçı Nine; ana mesaj 'ödemeyi MRC alır' (fiyat yok). Onaysız akış (Mustafa 19 Ara 16:29). Buffer 30 Ara 09:59 planlandı.",
+   "buffer_id": "6b34abd7ee76f8b08e58b3a8"
   }
  ],
  "onay_bekleyen_reels": [],
