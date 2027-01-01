@@ -816,7 +816,8 @@
     "sarıyer"
    ],
    "onay": true,
-   "not": "Kısa format (29 sn): Podcast; ana mesaj 'bölgenizdeki ustalara haber gider' + topraklama. Canlı yayında mikrofon vızıldıyor, laptop eli karıncalandırıyor; dinleyici topraklama diyor, Burak arıyor, iş kaydı açılıyor, SMS bölgedeki ustalara gidiyor; usta topraklamayı bağlayınca vızıltı bitiyor. Yeni karakter: Burak."
+   "not": "Kısa format (29 sn): Podcast; ana mesaj 'bölgenizdeki ustalara haber gider' + topraklama. Canlı yayında mikrofon vızıldıyor, laptop eli karıncalandırıyor; dinleyici topraklama diyor, Burak arıyor, iş kaydı açılıyor, SMS bölgedeki ustalara gidiyor; usta topraklamayı bağlayınca vızıltı bitiyor. Yeni karakter: Burak.",
+   "buffer_id": "6b375107bb0f54f22d4ad217"
   }
  ],
  "onay_bekleyen_reels": [],
